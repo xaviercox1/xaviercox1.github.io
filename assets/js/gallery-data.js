@@ -13,6 +13,18 @@ window.portfolioWorks = [
     "featured": true
   },
   {
+    "title": "Earth Tones & Anyplace · Raffy’s",
+    "src": "Content/New Portfolio/earth-tones-anyplace.mp4",
+    "thumb": "Content/GalleryRedesign/earth-tones-anyplace.jpg",
+    "year": "2026",
+    "medium": "Moving image",
+    "description": "",
+    "youtube": null,
+    "width": 1080,
+    "height": 1440,
+    "featured": true
+  },
+  {
     "title": "Earth Tones",
     "src": "Content/New Portfolio/earth-tones.mp4",
     "thumb": "Content/GalleryRedesign/07-earth-tones.jpg",
